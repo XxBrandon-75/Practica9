@@ -1,0 +1,79 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main.content {
+    flex: 1 0 auto;
+}
+article {
+    background: linear-gradient(to top, #6583d6, #ffffff);
+    min-height: 70vh;
+}
+#inicio h1{
+    padding: 15px;
+    border-left: 2px dotted rgb(120, 115, 147);
+}
+#inicio h1:hover{
+    color: rgb(68, 56, 136);
+}
+#inicio p{
+    padding: 20px;
+    background-color: rgb(230, 248, 246);
+    border-radius: 1em;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+#galeria h3{
+    font-style: italic;
+    border-bottom: 1px dashed rgb(34, 7, 155);
+}
+#galeria img{
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card-title {
+    color: #386e98;
+    font-weight: bold;
+}
+.card {
+    border-radius: 1rem;
+    overflow: hidden;
+}
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+    width: 100%;
+    display: block;
+}
+.ratio iframe {
+    border-radius: 1rem;
+}
+nav {
+    background-color: rgb(98, 103, 97);
+}
+nav .nav-link {
+    color: rgb(255, 191, 191) !important;
+}
+nav .nav-link.active {
+    font-weight: bold;
+}
+footer {
+    background-color: rgb(36, 33, 67);
+    color: rgb(176, 161, 161);
+    flex-shrink: 0;
+    width: 100%;
+    margin-top: auto;
+}
+footer .row {
+    align-items: center; 
+}

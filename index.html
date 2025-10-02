@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="Bootstrap/bootstrap.min.css">
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+    <title>Práctica 9</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="nav justify-content-end">
+                <li class="nav-item">
+                    <a class="nav-link active text-light" href="#">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="#acerca">¿Qué es IA?</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="#galeria">Galería</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="#contacto">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="content">
+    <article>
+        <div class="container py-4">
+            <div class="row align-items-center mb-4">
+                <div class="col-md-7" id="inicio">
+                    <h1 class="display-4">Inteligencia Artificial</h1>
+                    <p class="lead">La inteligencia artificial (IA) es una rama de la informática que busca crear sistemas capaces de realizar tareas que requieren inteligencia humana, como el aprendizaje, el razonamiento y la percepción.</p>
+                </div>
+                <div class="col-md-5 text-center">
+                    <img src="img/ia_entrada.jpg" class="img-fluid rounded shadow" alt="IA Imagen" style="max-height:220px;">
+                </div>
+            </div>
+            <div class="row mb-4 justify-content-center">
+                <div class="col-md-7 col-lg-5">
+                    <div style="background: #f8f9fa; border-radius: 1rem; box-shadow: 0 2px 12px rgba(0,0,0,0.08); padding: 1rem;">
+                        <div class="ratio ratio-16x9" style="border-radius: 0.7rem; overflow: hidden;">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/_tA5cinv0U8?si=F1JtfRzSvKMLv0cn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <div class="text-center mt-2" style="font-size: 0.95rem; color: #555;">
+                            Video: Introducción a la Inteligencia Artificial
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-10">
+                    <h3 class="mb-3 text-center">Aplicaciones de la Inteligencia Artificial</h3>
+                    <div class="table-responsive">
+                        <table class="table table-striped table-hover align-middle shadow rounded">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th scope="col">#</th>
+                                    <th scope="col">Área</th>
+                                    <th scope="col">Ejemplo</th>
+                                    <th scope="col">Descripción</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">1</th>
+                                    <td>Salud</td>
+                                    <td>Diagnóstico asistido por IA</td>
+                                    <td>La IA ayuda a analizar imágenes médicas y detectar enfermedades con alta precisión.</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">2</th>
+                                    <td>Finanzas</td>
+                                    <td>Detección de fraudes</td>
+                                    <td>Algoritmos que identifican patrones sospechosos en transacciones bancarias.</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">3</th>
+                                    <td>Educación</td>
+                                    <td>Plataformas adaptativas</td>
+                                    <td>Herramientas que personalizan el aprendizaje según el ritmo del estudiante.</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">4</th>
+                                    <td>Transporte</td>
+                                    <td>Vehículos autónomos</td>
+                                    <td>Coches que pueden conducirse solos usando sensores e IA.</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">5</th>
+                                    <td>Entretenimiento</td>
+                                    <td>Recomendaciones de contenido</td>
+                                    <td>Plataformas como Netflix o Spotify usan IA para sugerir música y películas.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="row" id="acerca">
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="img/ia_machine.jpg" class="card-img-top" alt="Machine Learning">
+                        <div class="card-body">
+                            <h5 class="card-title">Machine Learning</h5>
+                            <p class="card-text">Algoritmos que permiten a las máquinas aprender de los datos y mejorar con la experiencia.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="img/ia_vision.jpg" class="card-img-top" alt="Visión Artificial">
+                        <div class="card-body">
+                            <h5 class="card-title">Visión Artificial</h5>
+                            <p class="card-text">Permite a las computadoras interpretar y comprender el mundo visual.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="img/ia_lenguaje.jpg" class="card-img-top" alt="Procesamiento de Lenguaje Natural">
+                        <div class="card-body">
+                            <h5 class="card-title">Procesamiento de Lenguaje Natural</h5>
+                            <p class="card-text">La IA que entiende, interpreta y genera lenguaje humano.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-4" id="galeria">
+                <h3 class="mb-3 text-center">Galería IA</h3>
+                <div class="col-6 col-md-3 mb-3">
+                    <img src="img/ia_marketing.jpeg" class="img-fluid rounded gallery-img" alt="IA 1">
+                </div>
+                <div class="col-6 col-md-3 mb-3">
+                    <img src="img/ia_asistente.png" class="img-fluid rounded gallery-img" alt="IA 2">
+                </div>
+                <div class="col-6 col-md-3 mb-3">
+                    <img src="img/ia_economia.jpg" class="img-fluid rounded gallery-img" alt="IA 3">
+                </div>
+                <div class="col-6 col-md-3 mb-3">
+                    <img src="img/ia_medicina.jpg" class="img-fluid rounded gallery-img" alt="IA 4">
+                </div>
+            </div>
+        </div>
+    </article>
+    </main>
+    <footer id="contacto">
+        <div class="container-fluid py-3">
+            <div class="row">
+                <div class="col-6 text-start">
+                    <strong>UBICACIÓN</strong><br>
+                    Tuxtla Gutiérrez, Chiapas
+                </div>
+                <div class="col-6 text-end">
+                    <strong>CONTACTO</strong><br>
+                    contacto: brandonrgz06@gmail.com
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.gallery-img').forEach(function(img) {
+                img.addEventListener('mouseenter', function() {
+                    img.style.transform = 'scale(1.08)';
+                    img.style.transition = 'transform 0.3s';
+                    img.style.boxShadow = '0 4px 20px rgba(0,0,0,0.2)';
+                });
+                img.addEventListener('mouseleave', function() {
+                    img.style.transform = 'scale(1)';
+                    img.style.boxShadow = '';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
